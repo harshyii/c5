@@ -15,7 +15,7 @@
 
     currency: "INR",
 
-    freeDeliveryThreshold: 1500,
+    freeDeliveryThreshold: 1499,
 
     // CHANGE THIS TO YOUR ACTUAL DELIVERY FEE
     deliveryCharge: 99,
