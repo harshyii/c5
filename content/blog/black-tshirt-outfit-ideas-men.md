@@ -1,4 +1,5 @@
 ---
+status: draft
 title: "Black T-Shirt Outfit Ideas for Men"
 slug: "black-tshirt-outfit-ideas-men"
 category: "Men’s Streetwear & T-Shirts"
