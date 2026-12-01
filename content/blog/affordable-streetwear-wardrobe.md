@@ -1,4 +1,5 @@
 ---
+status: draft
 title: "How to Build an Affordable Streetwear Wardrobe"
 slug: "affordable-streetwear-wardrobe"
 category: "Men’s Streetwear & T-Shirts"
