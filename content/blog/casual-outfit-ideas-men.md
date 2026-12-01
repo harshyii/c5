@@ -1,4 +1,5 @@
 ---
+status: draft
 title: "Casual Outfit Ideas for Men: Practical Combinations"
 slug: "casual-outfit-ideas-men"
 category: "Men’s Streetwear & T-Shirts"
