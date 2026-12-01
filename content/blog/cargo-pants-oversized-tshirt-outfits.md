@@ -1,4 +1,5 @@
 ---
+status: draft
 title: "Cargo Pants and Oversized T-Shirts: Outfit Guide"
 slug: "cargo-pants-oversized-tshirt-outfits"
 category: "Men’s Streetwear & T-Shirts"
