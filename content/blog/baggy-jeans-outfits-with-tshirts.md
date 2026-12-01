@@ -1,4 +1,5 @@
 ---
+status: draft
 title: "How to Wear Baggy Jeans with T-Shirts"
 slug: "baggy-jeans-outfits-with-tshirts"
 category: "Men’s Streetwear & T-Shirts"
