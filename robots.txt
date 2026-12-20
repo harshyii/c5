@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://harshyii.github.io/c5/sitemap.xml
+
+Sitemap: https://c5.harshyii.workers.dev/sitemap.xml
