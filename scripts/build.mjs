@@ -4,7 +4,7 @@ import { marked } from 'marked';
 
 const ROOT=process.cwd();
 const API=process.env.PRODUCTS_API||'https://script.google.com/macros/s/AKfycbwedB2j2FwFYJoDQzjowsxCLmnIYf_jjLCwNkvZeBYjrUhX4Wks9c1r4_Rg9TuDj-9G/exec';
-const BASE=(process.env.SITE_URL||'https://harshyii.github.io/c5/').replace(/\/$/,'')+'/';
+const BASE=(process.env.SITE_URL||'https://c5.harshyii.workers.dev/').replace(/\/$/,'')+'/';
 const PAGE_SIZE=100;
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const slug=v=>String(v||'item').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,80)||'item';
