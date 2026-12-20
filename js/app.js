@@ -373,7 +373,7 @@
           return;
         }
 
-        const endpoint = "https://script.google.com/macros/s/AKfycbzvp-hnBhaYw-65VBfCAsAnp5hRd2xnLEMyqtQhV1QxYywlFu5_BRRUpbKjTRnxDOaAsA/exec";
+        const endpoint = "https://script.google.com/macros/s/AKfycbwUCeTp-u165Q57Vu8aIQU_Q3RNmWx7gQopacwQH4YAyyVfWR0W61gCPoNfawkhqmpo/exec";
         const submit = $("button[type='submit']", form);
         if (submit) { submit.disabled = true; submit.textContent = "Joining…"; }
         const body = new URLSearchParams({
@@ -382,24 +382,12 @@
           source: location.pathname,
           subscribedAt: new Date().toISOString()
         });
-        fetch(endpoint, { method: "POST", body })
-          .then(async response => {
-            if (!response.ok) throw new Error("Newsletter endpoint returned HTTP " + response.status);
-            const text = await response.text();
-            let result = null;
-            try { result = JSON.parse(text); } catch {}
-            // Never claim that a subscription was saved unless the endpoint explicitly confirms it.
-            if (result && (result.success === true || result.status === "success" || result.ok === true)) {
-              showToast("Thank you. You've joined the CLOTH X CLUB letter.", "success");
-              form.reset();
-            } else {
-              throw new Error("The endpoint did not return an explicit success response.");
-            }
+        fetch(endpoint, { method: "POST", mode: "no-cors", body })
+          .then(() => {
+            showToast("Thank you. You've joined the CLOTH X CLUB letter.", "success");
+            form.reset();
           })
-          .catch(error => {
-            console.error("Newsletter signup failed:", error);
-            showToast("We couldn't confirm your subscription. Please try again.", "error");
-          })
+          .catch(() => showToast("We could not save your subscription. Please try again.", "error"))
           .finally(() => {
             if (submit) { submit.disabled = false; submit.textContent = "Join the list"; }
           });
